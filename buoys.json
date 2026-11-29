@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-11-29T08:00:26.389Z",
+  "generatedAt": "2026-11-29T17:13:46.238Z",
   "buoys": [
     {
       "code": "europlatform",
       "name": "Europlatform",
       "lat": 51.999,
       "lon": 3.276,
-      "hm0": 1.26,
-      "time": "2026-11-29T08:40:00.000+01:00"
+      "hm0": 0.78,
+      "time": "2026-11-29T17:50:00.000+01:00"
     },
     {
       "code": "ijmuiden.munitiestort.2",
       "name": "IJmuiden (munitiestort / buitenhaven)",
       "lat": 52.86,
       "lon": 4.01,
-      "hm0": 1.39,
-      "time": "2026-11-29T08:40:00.000+01:00"
+      "hm0": 0.93,
+      "time": "2026-11-29T17:50:00.000+01:00"
     }
   ]
 }
