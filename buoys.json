@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-14T05:56:30.164Z",
+  "generatedAt": "2026-12-14T23:52:14.863Z",
   "buoys": [
     {
       "code": "ijmuiden.munitiestort.1",
       "name": "IJmuiden (munitiestort / buitenhaven)",
       "lat": 52.86,
       "lon": 4.01,
-      "hm0": 1.67,
-      "time": "2026-12-14T06:30:00.000+01:00"
+      "hm0": 1.48,
+      "time": "2026-12-15T00:30:00.000+01:00"
     }
   ]
 }
